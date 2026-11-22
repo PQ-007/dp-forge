@@ -5,3 +5,8 @@ dp_raylib_app(w03_jump      03_jump/main.cpp)
 dp_raylib_app(w03_platforms 04_platforms/main.cpp)
 dp_raylib_app(w03_tilemap   05_tilemap/main.cpp)
 target_link_libraries(w03_tilemap PRIVATE engine)   # engine/physics, engine/tilemap
+
+# Жинхэнэ tileset-тэй tile map (assets/tile-map/Tiny Swords)
+dp_raylib_app(w03_tiny_swords 06_tiny_swords/main.cpp)
+target_compile_definitions(w03_tiny_swords PRIVATE
+  "TS_DIR=\"${CMAKE_SOURCE_DIR}/assets/tile-map/Tiny Swords (Free Pack)/\"")
