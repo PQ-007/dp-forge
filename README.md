@@ -11,8 +11,9 @@
 ```
 dp-forge/
 ├── lessons/           БАГШ  долоо хоног бүрийн жишээ: уншиж, ажиллуулж, хуулж ав
-│   └── week02/              C++ ба game loop
-├── engine/            БАГШ  тоглоомын суурь блокууд (3-р долоо хоногоос)
+│   ├── week02/              C++ ба game loop
+│   └── week03/              вектор ба физик (үсрэлт, мөргөлдөөн)
+├── engine/            БАГШ  тоглоомын суурь блокууд: physics, tilemap
 ├── game/              ★ ТА  таны тоглоом
 │   ├── src/                 код (main.cpp, player.cpp, config.h …)
 │   └── assets/              зураг, дуу
@@ -89,3 +90,4 @@ git push                   # өөрийн fork руу илгээх
 | # | Сэдэв | Хуудас |
 |---|---|---|
 | 2 | C++ ба game loop | [lessons/week02](lessons/week02/README.md) |
+| 3 | Вектор ба физик: үсрэлт, таталцал, мөргөлдөөн | [lessons/week03](lessons/week03/README.md) |

@@ -38,6 +38,13 @@ function(dp_raylib_app name)
   endif()
 endfunction()
 
+# ===== engine/ : багшийн суурь блокууд (physics, tilemap …) =====
+# engine/ доторх бүх .cpp нэг сан болно. lessons ба game хоёулаа ашиглаж болно.
+file(GLOB_RECURSE ENGINE_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/engine/*.cpp)
+add_library(engine STATIC ${ENGINE_SOURCES})
+target_include_directories(engine PUBLIC ${CMAKE_SOURCE_DIR}/engine)
+target_link_libraries(engine PUBLIC raylib)
+
 # ===== lessons/ : долоо хоног бүрийн жишээ =====
 # lessons/weekNN/CMakeLists.txt бүрийг автоматаар олно
 file(GLOB LESSON_DIRS CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/lessons/week*)
@@ -52,5 +59,6 @@ endforeach()
 file(GLOB_RECURSE GAME_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/game/src/*.cpp)
 dp_raylib_app(game ${GAME_SOURCES})
 target_include_directories(game PRIVATE ${CMAKE_SOURCE_DIR}/game/src)
+target_link_libraries(game PRIVATE engine)   # #include "physics.h", "tilemap.h"
 # Зураг, дуу ачаалах: LoadTexture(ASSETS_DIR "hero.png")
 target_compile_definitions(game PRIVATE ASSETS_DIR="${CMAKE_SOURCE_DIR}/game/assets/")
