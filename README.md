@@ -17,6 +17,7 @@ dp-forge/
 ├── game/              ★ ТА  таны тоглоом
 │   ├── src/                 код (main.cpp, player.cpp, config.h …)
 │   └── assets/              зураг, дуу
+├── teacher-game/      БАГШ  жишээ тоглоом «Арлын хамгаалалт»: game/-тэй ижил бүтэц (src/, assets/, PLAN.md)
 ├── bots/                    8-р долоо хоногийн тэмцээн
 ├── CMakeLists.txt     БАГШ  бүгдийг build хийнэ (raylib-г автоматаар татна)
 ├── SETUP-WINDOWS.md         Windows дээр суулгах заавар (VS Code)

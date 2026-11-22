@@ -22,8 +22,8 @@
 #include <vector>
 
 // Зургийн хавтас. CMake (lessons/week03/CMakeLists.txt) бүтэн замыг өгнө.
-#ifndef TS_DIR
-#define TS_DIR "assets/tile-map/Tiny Swords (Free Pack)/"
+#ifndef ASSETS_DIR
+#define ASSETS_DIR "teacher-game/assets/"
 #endif
 
 const int TILE = 64;
@@ -98,16 +98,16 @@ int main() {
     InitWindow(COLS * TILE, ROWS * TILE, "DP club - Week 3: Tiny Swords tile map");
     SetTargetFPS(60);
 
-    Texture2D tileset = LoadTexture(TS_DIR "Terrain/Tileset/Tilemap_color1.png");
-    Texture2D shadow  = LoadTexture(TS_DIR "Terrain/Tileset/Shadow.png");
-    Sheet foam   = LoadSheet(TS_DIR "Terrain/Tileset/Water Foam.png", 16, 128);
-    Sheet tree   = LoadSheet(TS_DIR "Terrain/Resources/Wood/Trees/Tree1.png", 8, 241);
-    Sheet bush   = LoadSheet(TS_DIR "Terrain/Decorations/Bushes/Bushe1.png", 8, 79);
-    Sheet rock   = LoadSheet(TS_DIR "Terrain/Decorations/Rocks/Rock1.png", 1, 51);
-    Sheet wrock  = LoadSheet(TS_DIR "Terrain/Decorations/Rocks in the Water/Water Rocks_01.png", 16, 48);
-    Sheet sheep  = LoadSheet(TS_DIR "Terrain/Resources/Meat/Sheep/Sheep_Idle.png", 6, 84);
-    Sheet idle   = LoadSheet(TS_DIR "Units/Blue Units/Pawn/Pawn_Idle.png", 8, 135);
-    Sheet run    = LoadSheet(TS_DIR "Units/Blue Units/Pawn/Pawn_Run.png", 6, 135);
+    Texture2D tileset = LoadTexture(ASSETS_DIR "Terrain/Tileset/Tilemap_color1.png");
+    Texture2D shadow  = LoadTexture(ASSETS_DIR "Terrain/Tileset/Shadow.png");
+    Sheet foam   = LoadSheet(ASSETS_DIR "Terrain/Tileset/Water Foam.png", 16, 128);
+    Sheet tree   = LoadSheet(ASSETS_DIR "Terrain/Resources/Wood/Trees/Tree1.png", 8, 241);
+    Sheet bush   = LoadSheet(ASSETS_DIR "Terrain/Decorations/Bushes/Bushe1.png", 8, 79);
+    Sheet rock   = LoadSheet(ASSETS_DIR "Terrain/Decorations/Rocks/Rock1.png", 1, 51);
+    Sheet wrock  = LoadSheet(ASSETS_DIR "Terrain/Decorations/Rocks in the Water/Water Rocks_01.png", 16, 48);
+    Sheet sheep  = LoadSheet(ASSETS_DIR "Terrain/Resources/Meat/Sheep/Sheep_Idle.png", 6, 84);
+    Sheet idle   = LoadSheet(ASSETS_DIR "Units/Blue Units/Pawn/Pawn_Idle.png", 8, 135);
+    Sheet run    = LoadSheet(ASSETS_DIR "Units/Blue Units/Pawn/Pawn_Run.png", 6, 135);
     const Color WATER = { 71, 171, 169, 255 };
 
     // Газрын зүйлс (мод, бут …): нэг удаа map-аас уншина
