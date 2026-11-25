@@ -23,7 +23,7 @@
 
 // Зургийн хавтас. CMake (lessons/week03/CMakeLists.txt) бүтэн замыг өгнө.
 #ifndef ASSETS_DIR
-#define ASSETS_DIR "teacher-game/assets/"
+#define ASSETS_DIR "lessons/week03/06_tiny_swords/assets/"
 #endif
 
 const int TILE = 64;

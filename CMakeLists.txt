@@ -63,10 +63,3 @@ target_link_libraries(game PRIVATE engine)   # #include "physics.h", "tilemap.h"
 # Зураг, дуу ачаалах: LoadTexture(ASSETS_DIR "hero.png")
 target_compile_definitions(game PRIVATE ASSETS_DIR="${CMAKE_SOURCE_DIR}/game/assets/")
 
-# ===== teacher-game/ : багшийн жишээ тоглоом (Арлын хамгаалалт, Tiny Swords) =====
-# game/-тэй ижил бүтэцтэй. Сурагчид харьцуулж уншина.
-file(GLOB_RECURSE TEACHER_GAME_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/teacher-game/src/*.cpp)
-dp_raylib_app(teacher_game ${TEACHER_GAME_SOURCES})
-target_include_directories(teacher_game PRIVATE ${CMAKE_SOURCE_DIR}/teacher-game/src)
-target_link_libraries(teacher_game PRIVATE engine)
-target_compile_definitions(teacher_game PRIVATE ASSETS_DIR="${CMAKE_SOURCE_DIR}/teacher-game/assets/")
