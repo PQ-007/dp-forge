@@ -1,8 +1,6 @@
 # DP club
 
-Энэ repo бол **таны өөрийн тоглоомын суурь**. Fork хийсэн мөчөөс эхлэн `game/` хавтас бол **таных**: ямар тоглоом хийхээ өөрөө шийднэ.
-
-Багш долоо хоног бүр шинэ жишээ (`lessons/`), шинэ барилгын блок (`engine/`) нэмнэ. Та тэдгээрийг өөрийн тоглоомдоо холбож, улирлын төгсгөлд game jam-д өөрийн тоглоомтойгоо орно. Хэрэгсэл: C++ ба [raylib](https://www.raylib.com/).
+Компьютер, програм, тоглоом, AI, интернет **дотроо хэрхэн ажилладаг вэ** гэдгийг ойлгох улирал. Долоо хоног бүр багш жишээ програм (`lessons/`) нэмнэ: ажиллуулж, тоог нь өөрчилж, кодыг нь уншиж ойлгоно. Хэрэгсэл: C++ ба [raylib](https://www.raylib.com/).
 
 Бүтэн хөтөлбөр: <https://bright-starship-8e8a16.netlify.app/>
 
@@ -10,26 +8,22 @@
 
 ```text
 dp-forge/
-├── lessons/           БАГШ  долоо хоног бүрийн жишээ: уншиж, ажиллуулж, хуулж ав
+├── lessons/           БАГШ  долоо хоног бүрийн жишээ: ажиллуулж, өөрчилж, уншиж ойл
 │   ├── week02/              C++ ба game loop
-│   └── week03/              вектор, физик, tile map, Tiny Swords tileset
-├── engine/            БАГШ  тоглоомын суурь блокууд: physics, tilemap
-├── game/              ★ ТА  таны тоглоом
-│   ├── src/                 код (main.cpp, player.cpp, config.h …)
-│   └── assets/              зураг, дуу
-├── bots/                    8-р долоо хоногийн тэмцээн
+│   ├── week03/              вектор, физик, tile map
+│   └── week04/              тоглоомын AI: зам хайх, state machine, machine learning, neural network
+├── engine/            БАГШ  хэд хэдэн хичээлд хэрэглэгддэг код: physics, tilemap
+├── bots/              ★ ТА  тэмцээний bot (5-р долоо хоног)
 ├── CMakeLists.txt     БАГШ  бүгдийг build хийнэ (raylib-г автоматаар татна)
 ├── SETUP-WINDOWS.md         Windows дээр суулгах заавар (VS Code)
-├── CHEATSHEET.txt           git, build командуудын товч жагсаалт
-└── HOW-TO-CODE.md           game/ дотор код бичих заавар (юуг хаана, ямар дарааллаар)
+└── CHEATSHEET.txt           git, build командуудын товч жагсаалт
 ```
 
 ## Дүрэм
 
-1. **Зөвхөн `game/` дотор код бич** (8-р долоо хоногоос `bots/my_bot.cpp` ч гэсэн).
-2. **`lessons/`, `engine/`, `CMakeLists.txt`-г бүү засаарай.** Өөрчлөх хэрэгтэй бол файлыг `game/src/` руу хуулж аваад тэнд засна. Тэгвэл багшийн шинэчлэлийг татахад conflict хэзээ ч гарахгүй.
-3. **`game/src/` дотор шинэ `.cpp` файл, дэд хавтас** үүсгэж болно. Бүгд автоматаар build-д орно.
-4. **Зураг, дууг `game/assets/`-д** хийгээд `LoadTexture(ASSETS_DIR "hero.png")` гэж ачаална.
+1. **`lessons/` доторх кодыг засаж туршиж болно:** тоо өөрчлөх, шинэ мөр нэмэх. Эвдэрвэл `git restore .` хийгээд дахин эхэл.
+2. **Багшийн шинэчлэл татахын өмнө** өөрчлөлтөө commit хий эсвэл `git restore .` хий.
+3. **`engine/`, `CMakeLists.txt`-г бүү засаарай.**
 
 ## 1. Суулгах (нэг удаа)
 
@@ -64,9 +58,9 @@ cmake --build build
 Ажиллуулах:
 
 ```bash
-./build/game              # таны тоглоом
 ./build/w02_hello         # долоо хоног 2: w02_window, w02_move, w02_delta …
 ./build/w03_jump          # долоо хоног 3: w03_vectors, w03_gravity, w03_platforms, w03_tilemap, w03_tiny_swords
+./build/w04_pathfinding   # долоо хоног 4: w04_flowfield, w04_fsm, w04_evolution, w04_neural
 ```
 
 VS Code: **Ctrl+Shift+P → CMake: Set Launch/Debug Target** → програмаа сонгоод **Shift+F5**.
@@ -83,11 +77,18 @@ git push                   # өөрийн fork руу илгээх
 
 Бүх командын товч жагсаалт: **[CHEATSHEET.txt](CHEATSHEET.txt)**
 
-Тоглоомдоо шинэ зүйл нэмэх заавар (зоос, дайсан…): **[HOW-TO-CODE.md](HOW-TO-CODE.md)**
-
 ## Долоо хоногууд
 
 | # | Сэдэв | Хуудас |
 |---|---|---|
-| 2 | C++ ба game loop | [lessons/week02](lessons/week02/README.md) |
-| 3 | Вектор ба физик: үсрэлт, таталцал, мөргөлдөөн, tile map, tileset | [lessons/week03](lessons/week03/README.md) |
+| 0 | Компьютер, CS гэж юу вэ | |
+| 1 | NAND-аас компьютер угсрах (NandGame) | |
+| 2 | C++ ба game loop: код машин код болж, дэлгэц дээр хөдлөх | [lessons/week02](lessons/week02/README.md) |
+| 3 | Вектор ба физик: үсрэлт, таталцал, мөргөлдөөн, tile map | [lessons/week03](lessons/week03/README.md) |
+| 4 | Тоглоомын AI: түүх, зам хайх, шийдвэр гаргах, machine learning, neural network | [lessons/week04](lessons/week04/README.md) |
+| 5 | Тэмцээн #1: grid bot | [bots/](bots/README.md) |
+| 6 | Интернет хэрхэн ажилладаг | |
+| 7 | Client ба server | |
+| 8 | Lag ба sync | |
+| 9 | LLM хэрхэн ажилладаг, AI-г хэрэгсэл болгох | |
+| 10 | Төсөл ба showcase | |
