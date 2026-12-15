@@ -85,8 +85,9 @@ int main() {
     int goal = Id(42, 4);
     std::vector<int> dist;
     std::vector<Vector2> dir;
+    double t0 = GetTime();
     BuildField(wall, goal, dist, dir);
-    double fieldMs = 0;
+    double fieldMs = (GetTime() - t0) * 1000.0;   // хэдэн миллисекунд зарцуулсан бэ
 
     std::vector<Agent> agents;
     for (int i = 0; i < 300; i++) agents.push_back({ RandomOpenPos(wall), { 0, 0 } });
