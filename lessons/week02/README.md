@@ -11,7 +11,6 @@
 | 2 | `02_window/` | `InitWindow`, game loop, `BeginDrawing` / `EndDrawing`, координат |
 | 3 | `03_move/` | `IsKeyDown`, байрлал өөрчлөх, дэлгэцийн хязгаар |
 | 4 | `04_delta_time/` | `GetFrameTime()`: FPS-ээс үл хамааран ижил хурд (1–4 товчоор FPS солино) |
-| ★ | [`../../game/src/`](../../game/src/) | Таны тоглоом: `Player` struct, `UpdatePlayer`, `DrawPlayer`, debug (F1) |
 
 ## Game loop
 
@@ -33,7 +32,7 @@ while (цонх нээлттэй) {
 
 ## Сорил (гэртээ)
 
-1. ⭐ `config.h` дахь `PLAYER_SPEED`, өнгө, хэмжээг өөрчилж өөрийн дүрээ хий.
+1. ⭐ `03_move`-ийн хурд, өнгө, хэмжээг өөрчилж өөрийн дүрээ хий.
 2. ⭐ Shift дарахад 2 дахин хурдан гүйдэг болго (`IsKeyDown(KEY_LEFT_SHIFT)`).
 3. ⭐⭐ Тоглогч дэлгэцийн нэг талаас гараад нөгөө талаас гарч ирдэг (wrap-around) болго.
 4. ⭐⭐ Тэнгэрт санамсаргүй байрлалтай 100 од зур (`GetRandomValue`, массив).

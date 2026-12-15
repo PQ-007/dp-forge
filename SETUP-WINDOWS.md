@@ -131,7 +131,7 @@ git remote -v
 2. "Do you trust the authors…?" гэж асуувал → **Yes, I trust the authors**.
 3. "CMake Tools would like to configure IntelliSense…" гэвэл → **Allow**.
 
-✅ Зүүн талын Explorer-т `game`, `lessons`, `CMakeLists.txt` … харагдана.
+✅ Зүүн талын Explorer-т `lessons`, `engine`, `CMakeLists.txt` … харагдана.
 
 ### Б4. Kit сонгох (compiler-ээ заах)
 
@@ -156,19 +156,19 @@ git remote -v
 
 ### Б7. Ажиллуулах
 
-1. `Ctrl+Shift+P` → **CMake: Set Launch/Debug Target** → **game** сонгоно.
+1. `Ctrl+Shift+P` → **CMake: Set Launch/Debug Target** → **w02_move** сонгоно.
 2. `Ctrl+Shift+P` → **CMake: Run Without Debugging** (эсвэл **Shift+F5**).
 
-✅ Тоглоомын цонх нээгдэж, A/D-ээр дүр хөдөлнө. **ESC** дарж хаана.
+✅ Цонх нээгдэж, сумтай товчоор дүрс хөдөлнө. **ESC** дарж хаана.
 
-Бусад жишээг (`w02_hello`, `w02_window`, `w02_move`, `w02_delta`) мөн 1-р алхмаар сонгоод ажиллуулна. `w02_hello`-ийн гаралт доорх **Terminal** хэсэгт гарна.
+Бусад жишээг (`w02_hello`, `w02_window`, `w02_delta`, `w03_…`) мөн 1-р алхмаар сонгоод ажиллуулна. `w02_hello`-ийн гаралт доорх **Terminal** хэсэгт гарна.
 
 > ⚠️ **VS Code-ийн баруун дээд буланд гарах ▶ товчийг (Run C/C++ File) бүү дар.** Тэр ганц файлыг compile хийх гэж оролдоод алдаа өгнө. Үргэлж **Shift+F5** эсвэл **CMake: Run Without Debugging** ашигла.
 
 ### Б8. Анхны өөрчлөлт → commit → push
 
-1. `game/src/config.h`-г нээгээд `PLAYER_SPEED`-ийг `300.0f` → `600.0f` болгоод **Ctrl+S**.
-2. **Shift+F5** (автоматаар build хийгээд ажиллуулна). Дүр хурдан болсон уу?
+1. `lessons/week02/03_move/main.cpp`-г нээгээд хурдны тоог 2 дахин ихэсгээд **Ctrl+S**.
+2. **Shift+F5** (автоматаар build хийгээд ажиллуулна). Дүрс хурдан болсон уу?
 3. Терминалд:
    ```powershell
    git status
@@ -219,6 +219,6 @@ git push
 | `git pull` хийхэд VS Code-д `MERGE_MSG` таб нээгдэж гацсан | Тэр табыг хаа (`Ctrl+W`). Цаашид `--no-edit` нэмж бич. |
 | `Permission denied` / `403` push хийхэд | Багшийн repo руу push хийж байна. `git remote -v`-ээр `origin` нь **таны** fork мөн эсэхийг шалга. |
 | `'upstream' does not appear to be a git repository` | Б2-ын `git remote add upstream …` командыг ажиллуул. |
-| `CONFLICT` гэж гарсан | Багшдаа үзүүл. (Зөвхөн `game/` дотор код бичвэл гарахгүй.) |
+| `CONFLICT` гэж гарсан | Багшдаа үзүүл. (Pull-оос өмнө `git restore .` хийвэл гарахгүй.) |
 
 Шийдэгдэхгүй бол алдааны мессежийг **бүтнээр нь** хуулж багшдаа илгээ.

@@ -20,7 +20,7 @@
   CMake: Configure                 = cmake -S . -B build
   CMake: Build              F7     = cmake --build build
   CMake: Set Launch/Debug Target   аль програмыг ажиллуулах вэ
-                                   (game, w02_hello, w02_window …)
+                                   (w02_hello, w03_jump, w04_pathfinding …)
   CMake: Run Without Debugging     ажиллуулах  (Shift+F5)
                                    (өөрчлөлт байвал өөрөө build хийнэ)
   CMake: Debug              Ctrl+F5  debugger-тэй ажиллуулах
@@ -35,7 +35,6 @@
 --------------------------------------------------------------
   cmake -S . -B build         бэлдэх (нэг удаа, raylib татна)
   cmake --build build         build хийх (код өөрчлөх бүрт)
-  ./build/game                тоглоом ажиллуулах
   ./build/w02_hello           жишээнүүд: w02_window, w02_move,
                               w02_delta (ESC = хаах)
 
@@ -43,7 +42,7 @@
     засах → хадгалах → cmake --build build → ажиллуулах
 
   Эвдэрвэл:  rm -rf build   дараа нь дахин cmake -S . -B build
-  Windows PowerShell дээр:  .\build\Debug\game.exe
+  Windows PowerShell дээр:  .\build\Debug\w03_jump.exe
 
   !! 2 ба 2б-г ХОЛИХГҮЙ: хоёулаа нэг build/ хавтсыг ашигладаг.
 
@@ -81,7 +80,7 @@
 --------------------------------------------------------------
  6. АЛДАА ЗАСАХ / БУЦААХ
 --------------------------------------------------------------
-  git restore game/src/player.cpp
+  git restore lessons/week03/03_jump/main.cpp
         нэг файлыг сүүлийн commit-ийн байдал руу буцаах
         (commit хийгээгүй өөрчлөлт АЛГА БОЛНО!)
 
@@ -126,16 +125,15 @@
   5) git commit -m "Conflict шийдэв"
 
   Мэдэхгүй бол:  git merge --abort  (pull-оос өмнөх байдал руу)
-  Зөвхөн game/ дотор код бичвэл conflict гарахгүй!
+  Багшийн файлыг засаад commit хийвэл conflict гарч болно.
+  Туршсан өөрчлөлтөө pull-оос өмнө: git restore .
 
 --------------------------------------------------------------
  10. ДҮРЭМ
 --------------------------------------------------------------
-  * Зөвхөн game/ дотор код бич.
-  * lessons/, engine/, CMakeLists.txt-г бүү засаарай.
-    Өөрчлөх бол game/src/ руу хуулж аваад тэнд зас.
-  * Зураг, дуу -> game/assets/
-        LoadTexture(ASSETS_DIR "hero.png")
+  * lessons/ доторх тоог өөрчилж туршиж болно (хурд, хэмжээ …).
+    Багшийн шинэчлэл татахын өмнө:  git restore .
+  * engine/, CMakeLists.txt-г бүү засаарай.
   * Ажил дуусах бүрт: add -> commit -> push
 
   Гацвал: SETUP-WINDOWS.md-ийн "Түгээмэл асуудал" хүснэгт.
