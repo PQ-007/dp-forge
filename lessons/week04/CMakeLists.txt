@@ -1,0 +1,6 @@
+# Долоо хоног 4: тоглоомын AI (зам хайх, шийдвэр гаргах, сурах)
+dp_raylib_app(w04_pathfinding 01_pathfinding/main.cpp)
+dp_raylib_app(w04_flowfield   02_flow_field/main.cpp)
+dp_raylib_app(w04_fsm         03_fsm_guard/main.cpp)
+dp_raylib_app(w04_evolution   04_evolution/main.cpp)
+dp_raylib_app(w04_neural      05_neural_net/main.cpp)
