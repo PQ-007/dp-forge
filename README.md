@@ -11,9 +11,10 @@ dp-forge/
 ├── lessons/           БАГШ  долоо хоног бүрийн жишээ: ажиллуулж, өөрчилж, уншиж ойл
 │   ├── week02/              C++ ба game loop
 │   ├── week03/              вектор, физик, tile map
-│   └── week04/              тоглоомын AI: зам хайх, state machine, machine learning, neural network
+│   ├── week04/              тоглоомын AI: зам хайх, state machine, machine learning, neural network
+│   └── week05/              интернет: пакет, давхарга, TCP/UDP, HTTP
 ├── engine/            БАГШ  хэд хэдэн хичээлд хэрэглэгддэг код: physics, tilemap
-├── bots/              ★ ТА  тэмцээний bot (5-р долоо хоног)
+├── bots/              ★ ТА  тэмцээний bot (6-р долоо хоног)
 ├── CMakeLists.txt     БАГШ  бүгдийг build хийнэ (raylib-г автоматаар татна)
 ├── SETUP-WINDOWS.md         Windows дээр суулгах заавар (VS Code)
 └── CHEATSHEET.txt           git, build командуудын товч жагсаалт
@@ -61,6 +62,7 @@ cmake --build build
 ./build/w02_hello         # долоо хоног 2: w02_window, w02_move, w02_delta …
 ./build/w03_jump          # долоо хоног 3: w03_vectors, w03_gravity, w03_platforms, w03_tilemap, w03_tiny_swords
 ./build/w04_pathfinding   # долоо хоног 4: w04_flowfield, w04_fsm, w04_evolution, w04_neural
+./build/w05_packets       # долоо хоног 5: w05_layers, w05_tcp, w05_http
 ```
 
 VS Code: **Ctrl+Shift+P → CMake: Set Launch/Debug Target** → програмаа сонгоод **Shift+F5**.
@@ -86,8 +88,8 @@ git push                   # өөрийн fork руу илгээх
 | 2 | C++ ба game loop: код машин код болж, дэлгэц дээр хөдлөх | [lessons/week02](lessons/week02/README.md) |
 | 3 | Вектор ба физик: үсрэлт, таталцал, мөргөлдөөн, tile map | [lessons/week03](lessons/week03/README.md) |
 | 4 | Тоглоомын AI: түүх, зам хайх, шийдвэр гаргах, machine learning, neural network | [lessons/week04](lessons/week04/README.md) |
-| 5 | Тэмцээн #1: grid bot | [bots/](bots/README.md) |
-| 6 | Интернет хэрхэн ажилладаг | |
+| 5 | Интернет хэрхэн ажилладаг: пакет, router, давхарга, TCP/UDP, DNS, HTTP | [lessons/week05](lessons/week05/README.md) |
+| 6 | Тэмцээн #1: grid bot | [bots/](bots/README.md) |
 | 7 | Client ба server | |
 | 8 | Lag ба sync | |
 | 9 | LLM хэрхэн ажилладаг, AI-г хэрэгсэл болгох | |
